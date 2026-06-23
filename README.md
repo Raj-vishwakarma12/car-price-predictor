@@ -25,7 +25,7 @@ The model analyzes these inputs and predicts the expected resale value of the ca
 - Pandas
 - NumPy
 - Scikit-Learn
-- XGBoost
+- ExtraTreesRegressor
 - Streamlit
 - Pickle
 
@@ -49,7 +49,7 @@ Target variable was transformed using Log Transformation to improve prediction a
 
 ✅ Real-time Car Price Prediction
 
-✅ XGBoost Regressor Model
+✅ ExtraTrees Regressor Model
 
 ✅ Log Transformed Target Variable
 
