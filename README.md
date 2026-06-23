@@ -1,7 +1,7 @@
 
 # 🚗 Car Price Prediction App
 
-A Machine Learning based web application that predicts the resale value of used cars using different vehicle attributes. The project is built using XGBoost Regressor and deployed with Streamlit.
+A Machine Learning based web application that predicts the resale value of used cars using different vehicle attributes. The project is built using ExtraTreesRegressor and deployed with Streamlit.
 
 ## 📌 Project Overview
 
